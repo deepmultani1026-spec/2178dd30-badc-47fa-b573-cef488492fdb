@@ -1,9 +1,4 @@
-<img width="1257" height="327" alt="hourly outlook page" src="https://github.com/user-attachments/assets/eeef230f-d4d5-49a6-bac0-0f35eb1590f3" />
-<img width="1517" height="947" alt="home page " src="https://github.com/user-attachments/assets/e396ba02-eb1e-4d93-9502-28f8f5219a71" />
-<img width="1500" height="960" alt="forecast page " src="https://github.com/user-attachments/assets/754dd779-d405-4136-ab08-ff70ca63d37e" />
-<img width="1502" height="942" alt="daily detail page " src="https://github.com/user-attachments/assets/35d3c6ee-42bb-44e3-87cb-e31cceaef468" />
-<img width="882" height="901" alt="390 layout " src="https://github.com/user-attachments/assets/b5217923-582e-47fa-8763-d1e3a13f8789" />
-<img width="882" height="901" alt="390 layout " src="https://github.com/user-attachments/assets/6b8c0cf9-22be-4f87-9bf4-a7ba2f5d873c" />
+
 # Weatherly – Weather Forecast App
 
 Weatherly is a mobile-first weather application built with React, Vite and Material UI. It provides current weather conditions, hourly forecasts and a seven-day forecast for cities around the world.
@@ -109,4 +104,4 @@ Pawandeep Kaur
 ### Mobile Layout (390px)
 ![Weatherly Mobile Layout 1](https://github.com/user-attachments/assets/b5217923-582e-47fa-8763-d1e3a13f8789)
 
-![Weatherly Mobile Layout 2](https://github.com/user-attachments/assets/6b8c0cf9-22be-4f87-9bf4-a7ba2f5d873c)
+
