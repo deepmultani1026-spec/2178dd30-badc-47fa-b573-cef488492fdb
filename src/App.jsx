@@ -36,7 +36,6 @@ const weatherMap = {
   95: ["Thunderstorm", "⛈️"], 96: ["Thunderstorm", "⛈️"],
   99: ["Heavy thunderstorm", "⛈️"]
 };
-
 const weather = code => weatherMap[code] || ["Weather", "🌤️"];
 
 function WeatherProvider({ children }) {
