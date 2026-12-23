@@ -9,15 +9,28 @@ export default defineConfig({
       registerType: 'autoUpdate',
       includeAssets: ['favicon.svg'],
       manifest: {
-        name: 'Atlas Country Explorer',
-        short_name: 'Atlas',
-        description: 'Explore countries and save favourites.',
-        theme_color: '#1565c0',
-        background_color: '#ffffff',
+        name: 'Weatherly - Weather Forecast',
+        short_name: 'Weatherly',
+        description: 'Check current weather and seven-day forecasts anywhere in the world.',
+        theme_color: '#347fdb',
+        background_color: '#f3f7fc',
         display: 'standalone',
+        id: '/',
         start_url: '/',
+        scope: '/',
         icons: [
-          { src: '/favicon.svg', sizes: 'any', type: 'image/svg+xml', purpose: 'any maskable' }
+          {
+            src: '/pwa-192x192.png',
+            sizes: '192x192',
+            type: 'image/png',
+            purpose: 'any'
+          },
+          {
+            src: '/pwa-512x512.png',
+            sizes: '512x512',
+            type: 'image/png',
+            purpose: 'any'
+          }
         ]
       }
     })
